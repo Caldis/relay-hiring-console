@@ -1,0 +1,8 @@
+fastapi==0.119.1
+pydantic==2.14.4
+starlette==0.48.0
+uvicorn==0.38.0
+PyJWT==2.10.1
+pg8000==1.31.5
+XlsxWriter==3.2.9
+redis==6.4.0
