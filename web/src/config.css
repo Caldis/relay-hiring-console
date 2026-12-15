@@ -1,0 +1,24 @@
+.cfg { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; color: #182640; }
+.cfg-card { background: #fff; min-width: 0; padding: 20px 22px; border-radius: 14px; border: 1px solid #e4e9f2; box-shadow: 0 2px 5px #233b6405; }
+.cfg-card h3 { font-size: 16px; margin: 0; line-height: 1.4; font-weight: 600; }
+.cfg-card h3 .anticon { color: #476188; margin-right: 4px; }
+.cfg-bar, .cfg-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.cfg-bar { justify-content: space-between; margin-bottom: 12px; }
+.cfg-fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.cfg-fieldset[disabled] { pointer-events: none; opacity: .75; }
+.cfg-live { display: inline-flex; align-items: center; gap: 6px; color: #08785d; font-weight: 600; background: #e9f8f2; border-radius: 8px; padding: 6px 10px; font-size: 13px; }
+.cfg-muted, .cfg-label small { color: #64748b; font-size: 12px; font-weight: 400; }
+.cfg-label { display: flex; flex-direction: column; gap: 1px; font-weight: 500; line-height: 1.45; }
+.cfg-label small { font-family: ui-monospace, Menlo, monospace; }
+.cfg-policy { display: grid; gap: 20px; padding: 4px 0; }
+.cfg-policy label { display: flex; align-items: center; gap: 8px; margin-right: 12px; }
+.cfg-compare { margin-bottom: 16px; }
+.cfg-val { white-space: pre-wrap; overflow-wrap: anywhere; }
+.cfg-new { color: #1551bc; }
+.cfg .ant-table-thead > tr > th { font-size: 13px; background: #f6f8fc; color: #50617d; font-weight: 500; }
+.cfg .ant-tabs-nav { margin-bottom: 12px; }
+@media (max-width: 760px) {
+  .cfg-card { padding: 14px; }
+  .cfg .ant-tabs-tab + .ant-tabs-tab { margin-left: 20px; }
+  .cfg .cfg-actions { gap: 8px; }
+}
